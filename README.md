@@ -550,14 +550,7 @@ paper/
 
 ---
 
-# 🤝 Contribution
 
-For significant changes, document:
-
-1. What changed
-2. Why it changed
-3. What was tested
-4. Experimental impact, when applicable
 
 ---
 
@@ -570,14 +563,6 @@ The project is intended to progress from:
 The research paper will be based on **actual implementation and experimental results** obtained from the system.
 
 No performance claim should be added to the paper or README unless it is supported by recorded experiments.
-
----
-
-# 📜 License
-
-License: **To be finalized**
-
----
 
 <p align="center">
   <strong>ResQNet</strong><br>
