@@ -12,7 +12,7 @@
 
 ## 📌 Project Overview
 
-**ResQNet** is a research and prototype project that explores **node-to-node offline communication** between Android devices when conventional communication infrastructure is unavailable or unreliable.
+**ERVONET** is a research and prototype project that explores **node-to-node offline communication** between Android devices when conventional communication infrastructure is unavailable or unreliable.
 
 The project focuses on a decentralized communication model in which every participating device acts as a **communication node**. A node can originate a message, receive messages from nearby nodes, and relay messages toward other nodes.
 
@@ -28,9 +28,7 @@ In disaster areas and infrastructure-constrained environments, cellular networks
 
 In the target scenario, physical environments may also contain concrete structures, metal equipment, tanks, walkways, and dense piping that can further affect wireless coverage.
 
-As a result, a worker or user may need to move closer to another person simply to pass information.
-
-ResQNet investigates an offline, device-to-device alternative where nearby devices can communicate directly and use intermediate devices to extend message delivery beyond a single direct connection.
+As a result, a worker or user may need to move closer to another person simply to pass information.ERVONET investigates an offline, device-to-device alternative where nearby devices can communicate directly and use intermediate devices to extend message delivery beyond a single direct connection.
 
 ---
 
