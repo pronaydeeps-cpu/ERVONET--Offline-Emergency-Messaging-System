@@ -1,4 +1,4 @@
-# ResQNet — Node-to-Node Offline Communication for Disaster Areas
+# ERVONET :-Offline Emergency Messaging System
 
 <p align="center">
   <strong>An offline communication system for disaster and infrastructure-constrained environments</strong>
